@@ -1,0 +1,26 @@
+# 二进制
+bin/
+*.exe
+*.exe~
+
+# 日志
+logs/
+*.log
+
+# 本地配置
+config/config.local.yaml
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Go
+vendor/
+go.work
+go.work.sum
+
+# 系统
+.DS_Store
+Thumbs.db
